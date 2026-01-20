@@ -1,0 +1,1 @@
+2025-08-30 22:26:58 | INFO     | app.rate_limiter:_init_redis:32 - Redis connection established for rate limiting
